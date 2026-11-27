@@ -6,11 +6,13 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400&family=Gentium+Plus&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400&family=Gentium+Plus:wght@400;700&display=swap" rel="stylesheet">
 
   <!-- Enable responsiveness on mobile devices-->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="maroon"/>
+  <meta name="theme-color" content="maroon" media="(prefers-color-scheme: light)"/>
+  <meta name="theme-color" content="#4a0a12" media="(prefers-color-scheme: dark)"/>
+  <meta name="color-scheme" content="light dark">
 
   <meta name="description" content="Brendan Hugh Ritchie. Software developer and sometime philosopher.">
 
@@ -21,11 +23,15 @@
   <meta property="og:title" content="Brendan Ritchie">
   <meta property="og:description" content="Brendan Hugh Ritchie. Software developer and sometime philosopher.">
   <meta property="og:url" content="https://bhritchie.com/">
-  <meta property="og:image" content="https://bhritchie.com/public/logo-full.png">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://bhritchie.com/public/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Brendan Ritchie: software developer and sometime philosopher">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Brendan Ritchie">
   <meta name="twitter:description" content="Brendan Hugh Ritchie. Software developer and sometime philosopher.">
-  <meta name="twitter:image" content="https://bhritchie.com/public/logo-full.png">
+  <meta name="twitter:image" content="https://bhritchie.com/public/og-image.png">
+  <meta name="twitter:image:alt" content="Brendan Ritchie: software developer and sometime philosopher">
 
   <title>Brendan Ritchie</title>
 
@@ -58,6 +64,7 @@
   <style type="text/css">
     h2,h4,h5,h6{margin-top:1rem}dd,h1,h2,h3,h4,h5,h6{margin-bottom:.5rem}.sidebar-about h1,html{font-family:"Gentium Plus","Times New Roman",serif}ul.social li a,ul.social li a:hover{text-decoration:none}*{-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box}body,html{margin:0;padding:0}html{font-size:16px;line-height:1.5}@media (min-width:38em){html{font-size:20px}}body{color:#515151;background-color:#fff;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%}a{color:#268bd2;transition:filter .15s ease-in-out}a:focus,a:hover{filter:brightness(.5)}h1,h2,h3,h4,h5,h6{font-weight:700;line-height:1.25;color:#313131;text-rendering:optimizeLegibility}h1{font-size:2rem}h2{font-size:1.5rem}.lead,h3{font-size:1.25rem}h3{margin-top:1.5rem}h4,h5,h6{font-size:1rem}.page-title,.post-title,dl,ol,p,ul{margin-top:0}dl,ol,p,ul{margin-bottom:1rem}dt{font-weight:700}hr{position:relative;margin:1.5rem 0;border:0;border-top:1px solid #eee;border-bottom:1px solid #fff}img{display:block;max-width:100%;margin:0 0 1rem;border-radius:5px}.lead{font-weight:300}.container{max-width:38rem;padding-left:1rem;padding-right:1rem;margin-left:auto;margin-right:auto}.page,.post{margin-bottom:1em}.page-title,.post-title,.post-title a{color:#303030}.sidebar,ul.social li a{color:rgba(255,255,255,.7)}@media (min-width:48em){html{font-size:16px}}@media (min-width:58em){html{font-size:20px}}.sidebar{text-align:center;padding:2rem 1rem;background-color:#202020}.sidebar a{color:#fff}.sidebar-about h1{color:#fff;margin-top:0;font-size:2rem;margin-bottom:0;line-height:1}.content{padding-top:4rem;padding-bottom:1rem}@media (max-width:48em){.content{padding-top:1rem;padding-bottom:1rem}.custom-theme .sidebar{-webkit-clip-path:polygon(0 0,100% 0,100% 100%,0 calc(100% - 28px));clip-path:polygon(0 0,100% 0,100% 100%,0 calc(100% - 28px));padding-bottom:3rem}}@media (min-width:48em){.sidebar{position:fixed;top:0;left:0;bottom:0;width:18rem;text-align:left}.sidebar-sticky{position:absolute;right:1rem;bottom:1rem;left:1rem}.content{max-width:38rem;margin-left:20rem;margin-right:2rem}.layout-reverse .sidebar{left:auto;right:0}.layout-reverse .content{margin-left:2rem;margin-right:20rem}}@media (min-width:64em){.content{margin-left:22rem;margin-right:4rem}.layout-reverse .content{margin-left:4rem;margin-right:22rem}}.custom-theme .sidebar{background-color:maroon}.custom-theme .content a,.custom-theme .related-posts li a:hover,h1.post-title,h2.post-title,h3.post-title{color:maroon}.talks>ul{list-style:none;padding-left:0;margin-bottom:0}.talks>ul>li{color:maroon;margin-bottom:1.1rem}.talks>ul>li:last-child{margin-bottom:0}.talks ul ul{list-style:disc;padding-left:1.2rem;margin-top:.15rem;margin-bottom:0;color:#515151;line-height:1.3}.talks li::marker{color:maroon}.talks .description{color:#515151;font-family:"Alegreya Sans","Helvetica Neue",Arial,sans-serif;font-size:.76rem;line-height:1.5;margin:.45rem 0 0;padding-left:1.2rem}.sidebar .lead{font-size:1rem;line-height:1.2}.sidebar-nav{text-align:right}.sidebar-logo img{margin:20px auto}ul.social{list-style-type:none;display:inline-block;text-align:center;width:100%;margin:0 auto;padding:0}ul.social li{display:inline;padding:0 5px}ul.social li a:hover{color:#fff}ul.social li svg path{fill:rgba(255,255,255,.7)}.last-updated{margin-top:3rem;margin-bottom:0;font-size:.8rem;color:#9a9a9a}@media (min-width:48em){.content{position:relative;min-height:100vh;padding-bottom:5.5rem}.last-updated{position:absolute;left:1rem;right:1rem;bottom:1rem;margin:0}}
     /* Paper theme */
+    .sidebar-about h1{letter-spacing:-.01em} /* keeps the true-bold name on one line in the sidebar */
     :root{--bg:#fbf8f3}
     body{background:var(--bg)}
     .post-title{font-variant:small-caps;letter-spacing:.06em;font-weight:400;font-size:1.25rem}
@@ -73,6 +80,22 @@
     .talks .description{padding-left:0}
     @media (prefers-reduced-motion:no-preference){.content .post{animation:rise .6s ease both}.content .ornament+.post{animation-delay:.12s}}
     @keyframes rise{from{opacity:0;transform:translateY(8px)}}
+    /* Dark mode */
+    @media (prefers-color-scheme:dark){
+      :root{--bg:#1a1416}
+      body{background:var(--bg);color:#cfc6c6}
+      .custom-theme .sidebar{background-color:#4a0a12}
+      h1,h2,h3,h4,h5,h6{color:#eee}
+      .custom-theme .content a,.custom-theme h2.post-title,.custom-theme h3.post-title{color:#e8a0a0}
+      .post.about p{color:#e6dede}
+      .talks>ul::before{background:rgba(232,160,160,.3)}
+      .talks>ul>li{color:#f0b4b4}
+      .talks>ul>li::before{background:#e8a0a0}
+      .talks ul ul{color:#a89a9a}
+      .talks .description{color:#bdb3b3}
+      .ornament{color:#e8a0a0}
+      .last-updated{color:#7a6e6e}
+    }
   </style>
   <!-- <link rel="stylesheet" href="public/css/styles.css"> -->
 
@@ -189,7 +212,7 @@
 
 <!-- link to ethiopian philosophy blog -->
 
-    <p class="last-updated">Last updated September 2026</p>
+    <p class="last-updated">Last updated November 2026</p>
 
     </div>
   </body>
