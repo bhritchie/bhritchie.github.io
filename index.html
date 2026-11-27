@@ -61,11 +61,12 @@
     :root{--bg:#fbf8f3}
     body{background:var(--bg)}
     .post-title{font-variant:small-caps;letter-spacing:.06em;font-weight:400;font-size:1.25rem}
-    .post .lead-in{font-size:1.12rem;line-height:1.45;color:#3a3a3a}
+    .post.about p{font-size:1.12rem;line-height:1.45;color:#3a3a3a}
     .ornament{text-align:center;color:maroon;font-size:1.3rem;margin:1.6rem 0 1.2rem;opacity:.8}
     .custom-theme .content p a{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .25s ease}
     .custom-theme .content p a:hover,.custom-theme .content p a:focus{filter:none;background-size:100% 1px}
-    .talks>ul{border-left:2px solid rgba(128,0,0,.25);margin-left:.35rem;padding-left:1.2rem}
+    .talks>ul{position:relative;margin-left:.35rem;padding-left:calc(1.2rem + 2px)}
+    .talks>ul::before{content:"";position:absolute;left:0;top:calc(.45em + 6px);bottom:0;width:2px;background:rgba(128,0,0,.25)}
     .talks>ul>li{position:relative;margin-bottom:1.6rem}
     .talks>ul>li::before{content:"";position:absolute;left:calc(-1.2rem - 7px);top:.45em;width:12px;height:12px;border-radius:50%;background:maroon;box-shadow:0 0 0 3px var(--bg)}
     .talks ul ul{list-style:none;padding-left:0;font-variant:small-caps;letter-spacing:.03em;font-size:.82rem;color:#7a6a6a}
@@ -142,10 +143,10 @@
 
   <div class="content container">
 
-    <div class="post">
+    <div class="post about">
       <h2 class="post-title">About Brendan</h2>
 
-      <p class="lead-in">
+      <p>
 
       I've worked as a Staff Engineer and Engineering Manager at <a href="https://www.super.com/">Super.com</a> since 2019. I had previous stints at <a href="https://www.resolver.com/">Resolver</a>, <a href="https://www.betterez.com/">Betterez</a>, and <a href="https://blog.sandglaz.com/">Sandglaz</a>.
 
